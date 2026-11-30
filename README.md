@@ -7,4 +7,4 @@ Focused on documenting how each challenge works under the hood and what I learne
 ## Index
 
 ### Web
-- [Exposed `.git` Repository Reconstruction & Source Code Audit](web/exposed-git-repository.md)
+- [Exposed `.git` Repository Reconstruction & Inspection](web/exposed-git-repository.md)
