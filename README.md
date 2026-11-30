@@ -1,2 +1,2 @@
 # cybersecurity-lab-notes
-Structured technical notes from security labs.
+Technical notes and walkthroughs from hands-on cybersecurity labs.
