@@ -1,4 +1,4 @@
-# Exposed `.git` Repository Reconstruction & Inspection
+# Exposed .git Repository Reconstruction & Inspection
 
 - **Lab Context:** TryHackMe — *Room 404*
 - **Category:** Web Enumeration & Information Disclosure
