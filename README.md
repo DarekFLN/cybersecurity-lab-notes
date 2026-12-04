@@ -13,3 +13,6 @@ Focused on documenting how each challenge works under the hood and what I learne
 
 ### Reverse Engineering
 - [Static Binary Analysis & scanf Logic Bypass](reverse-engineering/static-analysis-scanf-password-bypass.md)
+
+### OSINT
+- [Email Enumeration & Gravatar Profile Discovery](osint/email-enumeration-gravatar-profile-discovery.md)
