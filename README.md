@@ -10,6 +10,7 @@ Focused on documenting how each challenge works under the hood and what I learne
 - [Exposed .git Repository Reconstruction & Inspection](web/exposed-git-repository.md)
 - [Command Injection & Blacklist Bypass via Web Panel](web/command-injection-blacklist-bypass.md)
 - [PHP 8.1.0-dev Backdoor Remote Code Execution](web/php-8.1.0-dev-backdoor-rce.md)
+- [IDOR Access Control Bypass via URL Parameter](web/idor-access-control-bypass.md)
 
 ### Reverse Engineering
 - [Static Binary Analysis & scanf Logic Bypass](reverse-engineering/static-analysis-scanf-password-bypass.md)
