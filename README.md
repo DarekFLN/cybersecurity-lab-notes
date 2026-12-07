@@ -1,8 +1,8 @@
 # Cybersecurity Lab Notes
 
-Notes and walkthroughs from cybersecurity labs, challenges, and virtual machines across TryHackMe, Hack The Box Academy, and local environments.
+Notes and step-by-step walkthroughs from cybersecurity labs and CTF challenges across TryHackMe, Hack The Box Academy, and local environments.
 
-Focused on documenting how each challenge works under the hood and what I learned from solving it.
+Each writeup covers the tools used, why the underlying vulnerability or behavior works the way it does, and practical mitigations to fix it. Flags and target IPs are replaced with `<REDACTED>` and `<TARGET_IP>` to avoid direct spoilers.
 
 ## Index
 
