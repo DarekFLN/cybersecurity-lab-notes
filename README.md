@@ -12,6 +12,7 @@ Each writeup covers the tools used, why the underlying vulnerability or behavior
 - [PHP 8.1.0-dev Backdoor Remote Code Execution](web/php-8.1.0-dev-backdoor-rce.md)
 - [IDOR Access Control Bypass via URL Parameter](web/idor-access-control-bypass.md)
 - [Client-Side Authentication Bypass via JavaScript Source Inspection](web/client-side-authentication-bypass.md)
+- [Markdown-to-PDF SSRF via HTML Injection](web/markdown-to-pdf-ssrf-bypass.md)
 
 ### Reverse Engineering
 - [Static Binary Analysis & scanf Logic Bypass](reverse-engineering/static-analysis-scanf-password-bypass.md)
