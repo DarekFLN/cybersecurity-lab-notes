@@ -13,6 +13,7 @@ Each writeup covers the tools used, why the underlying vulnerability or behavior
 - [IDOR Access Control Bypass via URL Parameter](web/idor-access-control-bypass.md)
 - [Client-Side Authentication Bypass via JavaScript Source Inspection](web/client-side-authentication-bypass.md)
 - [Markdown-to-PDF SSRF via HTML Injection](web/markdown-to-pdf-ssrf-bypass.md)
+- [Local File Inclusion (LFI) via Directory Traversal](web/local-file-inclusion-directory-traversal.md)
 
 ### Reverse Engineering
 - [Static Binary Analysis & scanf Logic Bypass](reverse-engineering/static-analysis-scanf-password-bypass.md)
