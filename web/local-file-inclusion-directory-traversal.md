@@ -11,7 +11,6 @@ The web app used a `page=` parameter in the URL to load different pages without 
 ## Tools Used
 
 - `Web Browser` — testing URL parameters and viewing page responses
-- `curl` — sending direct HTTP requests and checking status codes
 
 ## Technical Walkthrough
 
