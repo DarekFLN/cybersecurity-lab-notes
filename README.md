@@ -14,6 +14,7 @@ Each writeup covers the tools used, why the underlying vulnerability or behavior
 - [Client-Side Authentication Bypass via JavaScript Source Inspection](web/client-side-authentication-bypass.md)
 - [Markdown-to-PDF SSRF via HTML Injection](web/markdown-to-pdf-ssrf-bypass.md)
 - [Local File Inclusion (LFI) via Directory Traversal](web/local-file-inclusion-directory-traversal.md)
+- [Information Disclosure via robots.txt & Directory Brute-Forcing](web/information-disclosure-directory-bruteforcing.md)
 
 ### Reverse Engineering
 - [Static Binary Analysis & scanf Logic Bypass](reverse-engineering/static-analysis-scanf-password-bypass.md)
